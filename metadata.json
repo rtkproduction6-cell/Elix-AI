@@ -1,0 +1,8 @@
+{
+  "name": "Elix AI",
+  "description": "A sophisticated, multi-modal AI assistant powered by Gemini. Features include real-time streaming, image generation, web search grounding, and persistent chat history with a sleek, modern UI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
